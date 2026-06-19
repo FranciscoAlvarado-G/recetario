@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(90deg, #2a001b 0.000%, #78130c 16.667%, #ce480e 33.333%, #ff8d22 50.000%, #ffd543 66.667%, #ffff69 83.333%, #ffff8d 100.000%);
+    padding: 30px;
+
+}
+
+section{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 10vh;
+    height: 100vh;
+}
+
+.grid-recetario {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 10px;
+    contain: content;
+    position: relative;
+}
+
+.card-text-title {
+    font-family: 'Iosevka Charon', sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.card-img {
+    width: 100%;
+    height: 260px;
+    background: url(../imagenes/back-card2.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    text-align: center;
+}
+
+.card-img img {
+    width: 75%;
+    margin-top: 18px;
+    object-fit: contain;
+}
+
+.card-content {
+    background-color: white;
+    padding: 15px;
+    margin-top: -20px;
+    border-radius: 20px 20px 0 0;
+    flex: 1;
+}
+.card-content p {
+    margin-top: 10px;
+}
+
+.card-price {
+    display: flex;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    position: absolute;
+    right: 0;
+    height: 25px;
+    padding: 0 15px;
+    color: white;
+    border-radius: 0 0 0 10px;
+    background-color: red;
+}
+
+.form-group {
+    width: 200px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    height: 80vh;
+    position:static;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+    overflow-y: scroll;
+}
+
+#categorias {
+    width: 100%;
+    overflow-y: scroll;
+}
+
+.tarjeta{
+background:white;
+border-radius:10px;}
+
+tarjeta h3{
+margin:10px 0;}
+
+.tarjeta ul,.tarjeta ol{
+    padding-left:20px;
+    font-size:14px;
+}
+
+.tarjeta ul,.tarjeta ol{
+    padding-left:20px;
+    font-size:14px;
+}
